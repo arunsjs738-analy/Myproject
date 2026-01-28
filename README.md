@@ -1,7 +1,6 @@
-# Sales Data Analysis Project
-
+# Sales and profit analysis and visualization
 ## Overview
-This project analyzes sales data to understand business performance and identify useful insights for decision making.
+This project analyzes sales and profit data to understand business performance and identify useful insights for decision making.
 
 ## Objective
 - Analyze sales trends
@@ -10,9 +9,11 @@ This project analyzes sales data to understand business performance and identify
 
 ## Tools Used
 - Python (Pandas)
-- SQL
+- MYSQL
 - Power BI
 - Excel
+- Power BI
+- Tableau
 
 ## Work Done
 - Data cleaning and preprocessing
